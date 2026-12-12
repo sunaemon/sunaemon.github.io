@@ -3,7 +3,7 @@ title: sunaemon
 ---
 <ul>
   <li><a href="/math/"><span aria-hidden="true">🧮</span> math</a></li>
-  <li><a href="/blog/"><span aria-hidden="true">📝</span> blog</a></li>
+  <li><a href="https://zenn.dev/sunaemon"><span aria-hidden="true">📝</span> Zenn</a></li>
   <li>
     <a href="https://x.com/sunaemon0"><img src="/assets/logos/x.svg" width="16" height="16" alt="" style="object-fit: contain; vertical-align: -0.125em"> X @sunaemon0</a>
   </li>
